@@ -155,6 +155,7 @@
     <div class="section-title">Datos del trabajador</div>
     <div class="row">
       <div><label>N&deg; de siniestro</label><input type="text" id="siniestro"></div>
+      <div style="flex:2"><label>ART / EA / Mutual</label><input type="text" id="artEaMutual"></div>
     </div>
     <div class="row">
       <div style="flex:2"><label>Apellido y Nombre</label><input type="text" id="nombre"></div>
@@ -311,6 +312,7 @@ async function generatePdf() {
 
     // Datos del trabajador
     draw(document.getElementById('siniestro').value, 115, 97.5, 9);
+    draw(document.getElementById('artEaMutual').value, 112, 65, 11);
     draw(document.getElementById('nombre').value, 113, 136.5, 9);
     draw(document.getElementById('dni').value, 395, 136.5, 9);
 
